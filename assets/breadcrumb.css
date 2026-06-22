@@ -1,0 +1,34 @@
+/* Breadcrux - layout only. Colors come from Elementor controls or block supports. */
+.bcrux-breadcrumb {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.bcrux-breadcrumb .bcrux-item,
+.bcrux-breadcrumb .bcrux-separator {
+	display: inline-flex;
+	align-items: center;
+}
+
+.bcrux-breadcrumb a {
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.bcrux-breadcrumb .bcrux-separator svg {
+	width: 1em;
+	height: 1em;
+	fill: currentColor;
+}
+
+.bcrux-breadcrumb .bcrux-home-icon {
+	margin-right: 4px;
+}
+
+.bcrux-breadcrumb .bcrux-home-icon svg {
+	width: 1em;
+	height: 1em;
+	fill: currentColor;
+}

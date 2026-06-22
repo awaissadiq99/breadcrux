@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "breadcrux/breadcrumbs",
+	"version": "1.2.2",
+	"title": "Breadcrumbs",
+	"category": "widgets",
+	"icon": "arrow-right-alt2",
+	"description": "Lightweight breadcrumb trail (Home > Category > Post) for posts, pages, and custom post types.",
+	"keywords": [ "breadcrumb", "breadcrumbs", "navigation", "trail" ],
+	"textdomain": "breadcrux",
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right" ],
+		"color": {
+			"text": true,
+			"background": false,
+			"link": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"attributes": {
+		"homeText": { "type": "string", "default": "Home" },
+		"showHome": { "type": "boolean", "default": true },
+		"showPostType": { "type": "boolean", "default": true },
+		"showCategory": { "type": "boolean", "default": true },
+		"taxonomySlug": { "type": "string", "default": "" },
+		"separator": { "type": "string", "default": "›" }
+	},
+	"editorScript": "bcrux-breadcrumbs-editor",
+	"style": "bcrux-breadcrumbs"
+}
